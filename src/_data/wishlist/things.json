@@ -1,7 +1,7 @@
 [
   {
     "name": "Any book off of my wish list",
-    "url": "https://hardcover.app/@cinekal/lists/wishlist"
+    "url": "https://hardcover.app/@cinekal/lists/wishlist?order=books_author&direction=asc&start=0&limit=200&view=shelf"
   },
   {
     "name": "Thursday boots President",

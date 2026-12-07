@@ -39,6 +39,30 @@
         "priority": true
       },
       {
+        "name": "Firefighters",
+        "url": "https://shop.thesavannahbananas.com/products/tailgaters-5950-alternate-hat-white-orange-copy?variant=47014430015726",
+        "img": "https://shop.thesavannahbananas.com/cdn/shop/files/FFWebImageFront.jpg",
+        "priority": true
+      },
+      {
+        "name": "Tailgaiters",
+        "url": "https://shop.thesavannahbananas.com/products/tailgaters-5950-alternate-hat-white-orange?variant=47014427394286",
+        "img": "https://shop.thesavannahbananas.com/cdn/shop/files/TGFrontWebImage.jpg",
+        "priority": true
+      },
+      {
+        "name": "Coconuts",
+        "url": "https://shop.thesavannahbananas.com/products/coconuts-5950-alternate-hat-mint?variant=49531964489966",
+        "img": "https://shop.thesavannahbananas.com/cdn/shop/files/LBCFrontWebImage.jpg",
+        "priority": true
+      },
+      {
+        "name": "Clowns",
+        "url": "https://shop.thesavannahbananas.com/products/clowns-5950-alternate-hat-cream-navy?variant=49531965014254",
+        "img": "https://shop.thesavannahbananas.com/cdn/shop/files/ICFrontWebImage.jpg",
+        "priority": true
+      },
+      {
         "name": "Los Angeles Dodgers Blue",
         "url": "https://www.neweracap.com/products/los-angeles-dodgers-authentic-collection-59fifty-fitted?variant=42646633840867",
         "img": "https://www.neweracap.com/cdn/shop/products/9107566624798.jpg",
@@ -48,6 +72,23 @@
         "name": "Seattle Mariners Alt",
         "url": "https://www.neweracap.com/products/seattle-mariners-authentic-collection-alt-59fifty-fitted?variant=42646890447075",
         "img": "https://www.neweracap.com/cdn/shop/products/8916231225374.jpg",
+        "priority": true
+      }
+    ]
+  },
+  {
+    "name": "Chicago Bears",
+    "hats": [
+      {
+        "name": "Basic Fitted",
+        "url": "https://www.fanatics.com/nfl/chicago-bears/chicago-bears-new-era-team-basic-59fifty-fitted-hat-navy/o-2405+t-58600269+p-58830306471+z-9-3606178226?sku=12477448",
+        "img": "https://fanatics.frgimages.com/chicago-bears/mens-new-era-navy-chicago-bears-team-basic-59fifty-fitted-hat_pi3536000_altimages_ff_3536276-6bd229cf8fb16a5a2bf3alt1_full.jpg",
+        "priority": true
+      },
+      {
+        "name": "Logo Cuff Knits",
+        "url": "https://www.fanatics.com/nfl/chicago-bears/chicago-bears-new-era-team-logo-cuffed-knit-hat-with-pom-navy/o-3549+t-58156836+p-57319299437+z-9-15521681407",
+        "img": "https://fanatics.frgimages.com/chicago-bears/mens-new-era-navy-chicago-bears-team-logo-cuffed-knit-hat-with-pom_pi2830000_ff_2830192_full.jpg",
         "priority": true
       }
     ]
